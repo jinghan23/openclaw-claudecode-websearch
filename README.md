@@ -13,7 +13,7 @@ No extra API keys. No extra setup. Just borrows the built-in `WebSearch` tool fr
 ## How it works
 
 ```
-User: "websearch搜一下 X"  →  Clare runs websearch.sh  →  claude -p "..." --allowedTools "WebSearch"
+User: "search the web for X"  →  OpenClaw runs websearch.sh  →  claude -p "..." --allowedTools "WebSearch"
 ```
 
 Claude Code CLI handles the actual web search. Results come back clean with source links.
